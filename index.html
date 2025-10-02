@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌈 Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌟  Task Manager</h1>
+    <p class="subtitle">Organize, gamify, and visualize your tasks!</p>
+
+    <!-- Input & Priority -->
+    <div class="controls">
+      <input type="text" id="taskInput" placeholder="Enter a new task...">
+      <select id="prioritySelect">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+      <input type="date" id="dueDate">
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <!-- Categories -->
+    <div class="categories">
+      <input type="text" id="categoryInput" placeholder="Add category">
+      <button id="addCategoryBtn">Add</button>
+      <select id="categorySelect">
+        <option value="General">General</option>
+      </select>
+    </div>
+
+    <!-- Filters & Search -->
+    <div class="filters">
+      <button class="filter-btn" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <input type="text" id="searchInput" placeholder="Search tasks...">
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+
+    <!-- Gamification -->
+    <div class="stats">
+      <p>Points: <span id="points">0</span></p>
+      <p>Level: <span id="level">1</span></p>
+      <p>Badges: <span id="badges">0</span></p>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle">
+      <label>
+        <input type="checkbox" id="darkModeToggle"> Dark Mode
+      </label>
+    </div>
+
+    <p class="footer">IBM Edunet Internship Capstone Project</p>
+  </div>
+
+  <!-- Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
